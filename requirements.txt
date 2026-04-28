@@ -1,0 +1,7 @@
+mlflow
+pandas
+scikit-learn
+xgboost
+pytest
+matplotlib
+seaborn
